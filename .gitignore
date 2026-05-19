@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Claude Code
+.claude/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data artifacts (large binaries — pre-built index is committed intentionally)
+data/chroma_index/
+data/xbrl_raw/
